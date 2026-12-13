@@ -27,7 +27,7 @@ A modern AI-powered chatbot built with [Next.js](https://nextjs.org/), [Vercel A
 ## 📂 Folder Structure
 
 ```
-/nextjs-ai-chat
+/ai-chatbot
 ├── app/                # Next.js app directory (routes, pages, API)
 ├── components/         # Reusable UI components
 ├── lib/                # Utility functions and API integrations
@@ -44,8 +44,8 @@ A modern AI-powered chatbot built with [Next.js](https://nextjs.org/), [Vercel A
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/nextjs-ai-chat.git
-   cd nextjs-ai-chat
+   git clone https://github.com/prabhatisme/ai-chatbot.git
+   cd ai-chatbot
    ```
 
 2. **Install dependencies:**
@@ -96,7 +96,7 @@ You can also use a `.env.local` file, but for Docker, it's recommended to pass e
 
 You can deploy this project to [Vercel](https://vercel.com/) with one click:
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/your-username/nextjs-ai-chat&env=OPENAI_API_KEY)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/prabhatisme/ai-chatbot&env=OPENAI_API_KEY)
 
 1. Click the button above.
 2. Set your `OPENAI_API_KEY` in the Vercel dashboard when prompted.
